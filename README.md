@@ -6,7 +6,7 @@
 
 - 🌱 Learning **Advanced Backend, Data Structures & Algorithms**
 - 💬 Ask me about **Node.js, MongoDB, React, Python**
-- 📫 Reach me at: **your-email@gmail.com**
+- 📫 Reach me at: **vishxcodes@gmail.com**
 
 ## 🛠️ Tech Stack
 
